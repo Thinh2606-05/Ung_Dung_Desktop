@@ -1,0 +1,152 @@
+﻿namespace ThietKeForm
+{
+    partial class FormChinh
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.components = new System.ComponentModel.Container();
+            this.contextMenuStrip1 = new System.Windows.Forms.ContextMenuStrip(this.components);
+            this.menuStrip1 = new System.Windows.Forms.MenuStrip();
+            this.nguyễnNgọcBảoThịnhToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmiBai1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmiBai2 = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsmiBai3 = new System.Windows.Forms.ToolStripMenuItem();
+            this.bai4ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.bai5ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.bai6ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.bai7ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.menuStrip1.SuspendLayout();
+            this.SuspendLayout();
+            // 
+            // contextMenuStrip1
+            // 
+            this.contextMenuStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
+            this.contextMenuStrip1.Name = "contextMenuStrip1";
+            this.contextMenuStrip1.Size = new System.Drawing.Size(61, 4);
+            // 
+            // menuStrip1
+            // 
+            this.menuStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
+            this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.nguyễnNgọcBảoThịnhToolStripMenuItem});
+            this.menuStrip1.Location = new System.Drawing.Point(0, 0);
+            this.menuStrip1.Name = "menuStrip1";
+            this.menuStrip1.Size = new System.Drawing.Size(800, 28);
+            this.menuStrip1.TabIndex = 1;
+            this.menuStrip1.Text = "menuStrip1";
+            // 
+            // nguyễnNgọcBảoThịnhToolStripMenuItem
+            // 
+            this.nguyễnNgọcBảoThịnhToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.tsmiBai1,
+            this.tsmiBai2,
+            this.tsmiBai3,
+            this.bai4ToolStripMenuItem,
+            this.bai5ToolStripMenuItem,
+            this.bai6ToolStripMenuItem,
+            this.bai7ToolStripMenuItem});
+            this.nguyễnNgọcBảoThịnhToolStripMenuItem.Name = "nguyễnNgọcBảoThịnhToolStripMenuItem";
+            this.nguyễnNgọcBảoThịnhToolStripMenuItem.Size = new System.Drawing.Size(184, 24);
+            this.nguyễnNgọcBảoThịnhToolStripMenuItem.Text = "Nguyễn Ngọc Bảo Thịnh";
+            // 
+            // tsmiBai1
+            // 
+            this.tsmiBai1.Name = "tsmiBai1";
+            this.tsmiBai1.Size = new System.Drawing.Size(224, 26);
+            this.tsmiBai1.Text = "Bai1";
+            this.tsmiBai1.Click += new System.EventHandler(this.tsmiBai1_Click);
+            // 
+            // tsmiBai2
+            // 
+            this.tsmiBai2.Name = "tsmiBai2";
+            this.tsmiBai2.Size = new System.Drawing.Size(224, 26);
+            this.tsmiBai2.Text = "Bai2";
+            this.tsmiBai2.Click += new System.EventHandler(this.tsmiBai2_Click);
+            // 
+            // tsmiBai3
+            // 
+            this.tsmiBai3.Name = "tsmiBai3";
+            this.tsmiBai3.Size = new System.Drawing.Size(224, 26);
+            this.tsmiBai3.Text = "Bai3";
+            this.tsmiBai3.Click += new System.EventHandler(this.tsmiBai3_Click);
+            // 
+            // bai4ToolStripMenuItem
+            // 
+            this.bai4ToolStripMenuItem.Name = "bai4ToolStripMenuItem";
+            this.bai4ToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.bai4ToolStripMenuItem.Text = "Bai4";
+            this.bai4ToolStripMenuItem.Click += new System.EventHandler(this.bai4ToolStripMenuItem_Click);
+            // 
+            // bai5ToolStripMenuItem
+            // 
+            this.bai5ToolStripMenuItem.Name = "bai5ToolStripMenuItem";
+            this.bai5ToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.bai5ToolStripMenuItem.Text = "Bai5";
+            // 
+            // bai6ToolStripMenuItem
+            // 
+            this.bai6ToolStripMenuItem.Name = "bai6ToolStripMenuItem";
+            this.bai6ToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.bai6ToolStripMenuItem.Text = "Bai6";
+            // 
+            // bai7ToolStripMenuItem
+            // 
+            this.bai7ToolStripMenuItem.Name = "bai7ToolStripMenuItem";
+            this.bai7ToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.bai7ToolStripMenuItem.Text = "Bai6";
+            // 
+            // FormChinh
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.menuStrip1);
+            this.MainMenuStrip = this.menuStrip1;
+            this.Name = "FormChinh";
+            this.Text = "FormChinh";
+            this.menuStrip1.ResumeLayout(false);
+            this.menuStrip1.PerformLayout();
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.ContextMenuStrip contextMenuStrip1;
+        private System.Windows.Forms.MenuStrip menuStrip1;
+        private System.Windows.Forms.ToolStripMenuItem nguyễnNgọcBảoThịnhToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem tsmiBai1;
+        private System.Windows.Forms.ToolStripMenuItem tsmiBai2;
+        private System.Windows.Forms.ToolStripMenuItem tsmiBai3;
+        private System.Windows.Forms.ToolStripMenuItem bai4ToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem bai5ToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem bai6ToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem bai7ToolStripMenuItem;
+    }
+}
+
