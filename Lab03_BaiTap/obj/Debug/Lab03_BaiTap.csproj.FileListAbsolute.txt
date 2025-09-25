@@ -1,0 +1,15 @@
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_BaiTap\bin\Debug\Lab03_BaiTap.exe.config
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_BaiTap\bin\Debug\Lab03_BaiTap.exe
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_BaiTap\bin\Debug\Lab03_BaiTap.pdb
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_BaiTap\obj\Debug\Lab03_BaiTap.csproj.AssemblyReference.cache
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_BaiTap\obj\Debug\Lab03_BaiTap.Form1.resources
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_BaiTap\obj\Debug\Lab03_BaiTap.Properties.Resources.resources
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_BaiTap\obj\Debug\Lab03_BaiTap.csproj.GenerateResource.cache
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_BaiTap\obj\Debug\Lab03_BaiTap.csproj.CoreCompileInputs.cache
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_BaiTap\obj\Debug\Lab03_BaiTap.exe
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_BaiTap\obj\Debug\Lab03_BaiTap.pdb
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_BaiTap\bin\Debug\Newtonsoft.Json.dll
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_BaiTap\bin\Debug\Newtonsoft.Json.xml
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_BaiTap\obj\Debug\Lab03_BaiTap.frmThemMon.resources
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_BaiTap\obj\Debug\Lab03_BaiTap.frmTimKiem.resources
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_BaiTap\obj\Debug\Lab03_Ba.B8E40FA0.Up2Date

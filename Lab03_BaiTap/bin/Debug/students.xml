@@ -1,0 +1,228 @@
+﻿<ArrayOfStudent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Student>
+    <MSSV>2210001</MSSV>
+    <HoTenLot>Nguyễn Văn</HoTenLot>
+    <Ten>An</Ten>
+    <NgaySinh>2004-01-01</NgaySinh>
+    <Lop>CTK22</Lop>
+    <SoCMND>123456789</SoCMND>
+    <SDT>0901234567</SDT>
+    <DiaChi>Hà Nội</DiaChi>
+    <GioiTinh>Nam</GioiTinh>
+    <MonHoc>
+      <string>Mạng máy tính</string>
+      <string>Hệ điều hành</string>
+    </MonHoc>
+  </Student>
+  <Student>
+    <MSSV>2210002</MSSV>
+    <HoTenLot>Trần Thị</HoTenLot>
+    <Ten>Bình</Ten>
+    <NgaySinh>2004-02-15</NgaySinh>
+    <Lop>CTK22</Lop>
+    <SoCMND>223456789</SoCMND>
+    <SDT>0912345678</SDT>
+    <DiaChi>Hải Phòng</DiaChi>
+    <GioiTinh>Nữ</GioiTinh>
+    <MonHoc>
+      <string>Lập trình CSDL</string>
+      <string>Lập trình mạng</string>
+    </MonHoc>
+  </Student>
+  <Student>
+    <MSSV>2210003</MSSV>
+    <HoTenLot>Lê Văn</HoTenLot>
+    <Ten>Cường</Ten>
+    <NgaySinh>2004-03-20</NgaySinh>
+    <Lop>CTK22</Lop>
+    <SoCMND>323456789</SoCMND>
+    <SDT>0923456789</SDT>
+    <DiaChi>Đà Nẵng</DiaChi>
+    <GioiTinh>Nam</GioiTinh>
+    <MonHoc>
+      <string>Đồ án cơ sở</string>
+      <string>Mạng máy tính</string>
+    </MonHoc>
+  </Student>
+  <Student>
+    <MSSV>2210004</MSSV>
+    <HoTenLot>Phạm Thị</HoTenLot>
+    <Ten>Dung</Ten>
+    <NgaySinh>2004-04-10</NgaySinh>
+    <Lop>CTK22</Lop>
+    <SoCMND>423456789</SoCMND>
+    <SDT>0934567890</SDT>
+    <DiaChi>Quảng Ninh</DiaChi>
+    <GioiTinh>Nữ</GioiTinh>
+    <MonHoc>
+      <string>Phương pháp NCKH</string>
+      <string>Lập trình CSDL</string>
+    </MonHoc>
+  </Student>
+  <Student>
+    <MSSV>2210005</MSSV>
+    <HoTenLot>Hoàng Văn</HoTenLot>
+    <Ten>Em</Ten>
+    <NgaySinh>2004-05-25</NgaySinh>
+    <Lop>CTK22</Lop>
+    <SoCMND>523456789</SoCMND>
+    <SDT>0945678901</SDT>
+    <DiaChi>Huế</DiaChi>
+    <GioiTinh>Nam</GioiTinh>
+    <MonHoc>
+      <string>Lập trình trên thiết bị di động</string>
+      <string>An toàn và bảo mật hệ thống</string>
+    </MonHoc>
+  </Student>
+  <Student>
+    <MSSV>2310001</MSSV>
+    <HoTenLot>Nguyễn Thị</HoTenLot>
+    <Ten>Hoa</Ten>
+    <NgaySinh>2005-01-12</NgaySinh>
+    <Lop>CTK23</Lop>
+    <SoCMND>623456789</SoCMND>
+    <SDT>0956789012</SDT>
+    <DiaChi>Hà Nội</DiaChi>
+    <GioiTinh>Nữ</GioiTinh>
+    <MonHoc>
+      <string>Mạng máy tính</string>
+      <string>Lập trình mạng</string>
+    </MonHoc>
+  </Student>
+  <Student>
+    <MSSV>2310002</MSSV>
+    <HoTenLot>Đỗ Văn</HoTenLot>
+    <Ten>Hùng</Ten>
+    <NgaySinh>2005-02-08</NgaySinh>
+    <Lop>CTK23</Lop>
+    <SoCMND>723456789</SoCMND>
+    <SDT>0967890123</SDT>
+    <DiaChi>Nam Định</DiaChi>
+    <GioiTinh>Nam</GioiTinh>
+    <MonHoc>
+      <string>Đồ án cơ sở</string>
+      <string>Lập trình trên thiết bị di động</string>
+    </MonHoc>
+  </Student>
+  <Student>
+    <MSSV>2310003</MSSV>
+    <HoTenLot>Vũ Thị</HoTenLot>
+    <Ten>Lan</Ten>
+    <NgaySinh>2005-03-19</NgaySinh>
+    <Lop>CTK23</Lop>
+    <SoCMND>823456789</SoCMND>
+    <SDT>0978901234</SDT>
+    <DiaChi>Thái Bình</DiaChi>
+    <GioiTinh>Nữ</GioiTinh>
+    <MonHoc>
+      <string>Phương pháp NCKH</string>
+      <string>Lập trình CSDL</string>
+    </MonHoc>
+  </Student>
+  <Student>
+    <MSSV>2310004</MSSV>
+    <HoTenLot>Ngô Văn</HoTenLot>
+    <Ten>Mạnh</Ten>
+    <NgaySinh>2005-04-11</NgaySinh>
+    <Lop>CTK23</Lop>
+    <SoCMND>923456789</SoCMND>
+    <SDT>0989012345</SDT>
+    <DiaChi>Hà Nội</DiaChi>
+    <GioiTinh>Nam</GioiTinh>
+    <MonHoc>
+      <string>An toàn và bảo mật hệ thống</string>
+      <string>Hệ điều hành</string>
+    </MonHoc>
+  </Student>
+  <Student>
+    <MSSV>2310005</MSSV>
+    <HoTenLot>Trịnh Thị</HoTenLot>
+    <Ten>Ngà</Ten>
+    <NgaySinh>2005-05-21</NgaySinh>
+    <Lop>CTK23</Lop>
+    <SoCMND>133456789</SoCMND>
+    <SDT>0990123456</SDT>
+    <DiaChi>Hải Dương</DiaChi>
+    <GioiTinh>Nữ</GioiTinh>
+    <MonHoc>
+      <string>Lập trình CSDL</string>
+      <string>Mạng máy tính</string>
+    </MonHoc>
+  </Student>
+  <Student>
+    <MSSV>2410001</MSSV>
+    <HoTenLot>Nguyễn Văn</HoTenLot>
+    <Ten>Phúc</Ten>
+    <NgaySinh>2006-01-07</NgaySinh>
+    <Lop>CTK24</Lop>
+    <SoCMND>233456789</SoCMND>
+    <SDT>0902345678</SDT>
+    <DiaChi>Hà Nội</DiaChi>
+    <GioiTinh>Nam</GioiTinh>
+    <MonHoc>
+      <string>Lập trình mạng</string>
+      <string>Lập trình trên thiết bị di động</string>
+    </MonHoc>
+  </Student>
+  <Student>
+    <MSSV>2410002</MSSV>
+    <HoTenLot>Trần Thị</HoTenLot>
+    <Ten>Quyên</Ten>
+    <NgaySinh>2006-02-18</NgaySinh>
+    <Lop>CTK24</Lop>
+    <SoCMND>333456789</SoCMND>
+    <SDT>0913456789</SDT>
+    <DiaChi>Hà Nam</DiaChi>
+    <GioiTinh>Nữ</GioiTinh>
+    <MonHoc>
+      <string>Đồ án cơ sở</string>
+      <string>Mạng máy tính</string>
+    </MonHoc>
+  </Student>
+  <Student>
+    <MSSV>2410003</MSSV>
+    <HoTenLot>Lê Văn</HoTenLot>
+    <Ten>Sơn</Ten>
+    <NgaySinh>2006-03-09</NgaySinh>
+    <Lop>CTK24</Lop>
+    <SoCMND>433456789</SoCMND>
+    <SDT>0924567890</SDT>
+    <DiaChi>Thanh Hóa</DiaChi>
+    <GioiTinh>Nam</GioiTinh>
+    <MonHoc>
+      <string>Hệ điều hành</string>
+      <string>Phương pháp NCKH</string>
+    </MonHoc>
+  </Student>
+  <Student>
+    <MSSV>2410004</MSSV>
+    <HoTenLot>Phạm Thị</HoTenLot>
+    <Ten>Trang</Ten>
+    <NgaySinh>2006-04-22</NgaySinh>
+    <Lop>CTK24</Lop>
+    <SoCMND>533456789</SoCMND>
+    <SDT>0935678901</SDT>
+    <DiaChi>Ninh Bình</DiaChi>
+    <GioiTinh>Nữ</GioiTinh>
+    <MonHoc>
+      <string>Lập trình trên thiết bị di động</string>
+      <string>An toàn và bảo mật hệ thống</string>
+    </MonHoc>
+  </Student>
+  <Student>
+    <MSSV>2410005</MSSV>
+    <HoTenLot>Hoàng Văn</HoTenLot>
+    <Ten>Vũ</Ten>
+    <NgaySinh>2006-05-30</NgaySinh>
+    <Lop>CTK24</Lop>
+    <SoCMND>633456789</SoCMND>
+    <SDT>0946789012</SDT>
+    <DiaChi>Nghệ An</DiaChi>
+    <GioiTinh>Nam</GioiTinh>
+    <MonHoc>
+      <string>Mạng máy tính</string>
+      <string>Hệ điều hành</string>
+    </MonHoc>
+  </Student>
+</ArrayOfStudent>

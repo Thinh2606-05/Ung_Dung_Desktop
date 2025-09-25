@@ -1,0 +1,10 @@
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_DocXML\bin\Debug\Lab03_DocXML.exe.config
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_DocXML\bin\Debug\Lab03_DocXML.exe
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_DocXML\bin\Debug\Lab03_DocXML.pdb
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_DocXML\obj\Debug\Lab03_DocXML.csproj.AssemblyReference.cache
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_DocXML\obj\Debug\Lab03_DocXML.Properties.Resources.resources
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_DocXML\obj\Debug\Lab03_DocXML.csproj.GenerateResource.cache
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_DocXML\obj\Debug\Lab03_DocXML.csproj.CoreCompileInputs.cache
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_DocXML\obj\Debug\Lab03_DocXML.exe
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_DocXML\obj\Debug\Lab03_DocXML.pdb
+D:\Phát triển ứng dụng desktop\Lab03\Lab03_ThaoTacTapTin\Lab03_DocXML\obj\Debug\Lab03_DocXML.frmChinh.resources

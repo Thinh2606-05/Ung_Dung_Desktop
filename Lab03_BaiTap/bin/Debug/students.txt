@@ -1,0 +1,15 @@
+﻿2210001	Nguyễn Văn	An	01/01/2004	CTK22	123456789	0901234567	Hà Nội	Nam	Mạng máy tính,Hệ điều hành
+2210002	Trần Thị	Bình	15/02/2004	CTK22	223456789	0912345678	Hải Phòng	Nữ	Lập trình CSDL,Lập trình mạng
+2210003	Lê Văn	Cường	20/03/2004	CTK22	323456789	0923456789	Đà Nẵng	Nam	Đồ án cơ sở,Mạng máy tính
+2210004	Phạm Thị	Dung	10/04/2004	CTK22	423456789	0934567890	Quảng Ninh	Nữ	Phương pháp NCKH,Lập trình CSDL
+2210005	Hoàng Văn	Em	25/05/2004	CTK22	523456789	0945678901	Huế	Nam	Lập trình trên thiết bị di động,An toàn và bảo mật hệ thống
+2310001	Nguyễn Thị	Hoa	12/01/2005	CTK23	623456789	0956789012	Hà Nội	Nữ	Mạng máy tính,Lập trình mạng
+2310002	Đỗ Văn	Hùng	08/02/2005	CTK23	723456789	0967890123	Nam Định	Nam	Đồ án cơ sở,Lập trình trên thiết bị di động
+2310003	Vũ Thị	Lan	19/03/2005	CTK23	823456789	0978901234	Thái Bình	Nữ	Phương pháp NCKH,Lập trình CSDL
+2310004	Ngô Văn	Mạnh	11/04/2005	CTK23	923456789	0989012345	Hà Nội	Nam	An toàn và bảo mật hệ thống,Hệ điều hành
+2310005	Trịnh Thị	Ngà	21/05/2005	CTK23	133456789	0990123456	Hải Dương	Nữ	Lập trình CSDL,Mạng máy tính
+2410001	Nguyễn Văn	Phúc	07/01/2006	CTK24	233456789	0902345678	Hà Nội	Nam	Lập trình mạng,Lập trình trên thiết bị di động
+2410002	Trần Thị	Quyên	18/02/2006	CTK24	333456789	0913456789	Hà Nam	Nữ	Đồ án cơ sở,Mạng máy tính
+2410003	Lê Văn	Sơn	09/03/2006	CTK24	433456789	0924567890	Thanh Hóa	Nam	Hệ điều hành,Phương pháp NCKH
+2410004	Phạm Thị	Trang	22/04/2006	CTK24	533456789	0935678901	Ninh Bình	Nữ	Lập trình trên thiết bị di động,An toàn và bảo mật hệ thống
+2410005	Hoàng Văn	Vũ	30/05/2006	CTK24	633456789	0946789012	Nghệ An	Nam	Mạng máy tính,Hệ điều hành
